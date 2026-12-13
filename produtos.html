@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos | Vellé by JÓCROCHÉ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Vellé by JÓCROCHÉ">
+        <img src="img/logo.png" alt="Vellé by JÓCROCHÉ">
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Início</a>
+        <a href="produtos.html" class="active">Produtos</a>
+        <a href="encomende.html">Encomende</a>
+        <a href="sobre.html">Sobre Nós</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" onclick="openCart()" aria-label="Abrir sacola">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Acervo Vellé</span>
+        <h1 class="section-title">Nossas Peças</h1>
+        <p>Explore nossas criações disponíveis para pronta entrega ou encomende seu modelo favorito na cor desejada.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="catalog-controls">
+          <div class="filter-tabs">
+            <button class="filter-btn active" data-cat="todos">Todas</button>
+            <button class="filter-btn" data-cat="bolsas">Bolsas</button>
+            <button class="filter-btn" data-cat="moda">Moda</button>
+            <button class="filter-btn" data-cat="decoracao">Casa & Décor</button>
+            <button class="filter-btn" data-cat="amigurumis">Amigurumis</button>
+          </div>
+
+          <div class="catalog-filters-right">
+            <select id="status-filter" class="control-input" aria-label="Filtrar disponibilidade">
+              <option value="todos">Disponibilidade: Todas</option>
+              <option value="pronta-entrega">Pronta Entrega</option>
+              <option value="sob-encomenda">Sob Encomenda</option>
+            </select>
+            <input type="search" id="search-filter" class="control-input" placeholder="Buscar peça ou fio...">
+          </div>
+        </div>
+
+        <div class="products-grid" id="catalog-products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="Vellé by JÓCROCHÉ" class="footer-logo">
+          <p style="font-size: 0.86rem;">Alta artesania em crochê feita à mão no Brasil. Peças autorais e encomendas exclusivas.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="encomende.html">Sob Encomenda</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="sobre.html#cuidados">Cuidados com o Crochê</a></li>
+            <li><a href="encomende.html">Prazos de Produção</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://instagram.com/by_jocroche" target="_blank" rel="noopener">Instagram: @by_jocroche</a></li>
+            <li>Atendimento via WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vellé by JÓCROCHÉ. Todos os direitos reservados.</span>
+        <span>Feito à mão com afeto.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay-backdrop" id="overlay-backdrop" onclick="closeAllModals()"></div>
+  <div class="product-modal" id="product-modal"><div id="modal-content"></div></div>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3>Sua Sacola</h3>
+      <button class="icon-btn" onclick="closeAllModals()" style="font-size: 1.5rem;">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">R$ XX,XX</span>
+      </div>
+      <button class="btn btn-gold" style="width: 100%;" onclick="checkoutWhatsApp()">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

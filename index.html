@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vellé by JÓCROCHÉ | Alta Artesania em Crochê</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Vellé by JÓCROCHÉ">
+        <img src="img/logo.png" alt="Vellé by JÓCROCHÉ">
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="active">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="encomende.html">Encomende</a>
+        <a href="sobre.html">Sobre Nós</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="produtos.html" class="icon-btn" aria-label="Buscar peças">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </a>
+        <button class="icon-btn" onclick="openCart()" aria-label="Abrir sacola">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Ateliê Vellé — Alta Artesania</span>
+          <h1 class="hero-title">A arte do crochê contemporâneo.</h1>
+          <p class="hero-subtitle">
+            Peças tecidas à mão com fios selecionados, unindo tradição, afeto e sofisticação atemporal.
+          </p>
+          <div class="hero-buttons">
+            <a href="produtos.html" class="btn btn-gold">Explorar Coleção</a>
+            <a href="encomende.html" class="btn btn-outline">Sob Encomenda</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="img/bolsa-branca-dourada.png" alt="Bolsa Hobo Branca com Fio Dourado">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curadoria</span>
+            <h2 class="section-title">Coleções do Ateliê</h2>
+          </div>
+          <a href="produtos.html" class="btn btn-outline">Ver Todas</a>
+        </div>
+
+        <div class="collections-grid">
+          <a href="produtos.html?cat=bolsas" class="collection-card">
+            <div class="collection-img-wrap">
+              <img src="img/bolsa-branca-dourada.png" alt="Linha Luxo Dourada">
+            </div>
+            <h3>Linha Luxo Dourada</h3>
+            <p>Acabamentos metalizados e brilho sutil</p>
+          </a>
+
+          <a href="produtos.html?cat=bolsas" class="collection-card">
+            <div class="collection-img-wrap">
+              <img src="img/bolsa-marrom-pingentes.png" alt="Totes e Pingentes">
+            </div>
+            <h3>Totes & Pingentes</h3>
+            <p>Versatilidade e charme para o dia a dia</p>
+          </a>
+
+          <a href="produtos.html?cat=bolsas" class="collection-card">
+            <div class="collection-img-wrap">
+              <img src="img/bolsa-amarela-corrente.png" alt="Tons Pastel">
+            </div>
+            <h3>Tons Pastel</h3>
+            <p>Cores suaves com alças em corrente</p>
+          </a>
+
+          <a href="produtos.html?cat=bolsas" class="collection-card">
+            <div class="collection-img-wrap">
+              <img src="img/bolsa-rosa-perolas.png" alt="Detalhes em Pérolas">
+            </div>
+            <h3>Detalhes em Pérolas</h3>
+            <p>Feminilidade e toque artesanal exclusivo</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-bg-sand">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Edição Limitada</span>
+            <h2 class="section-title">Peças em Destaque</h2>
+          </div>
+          <a href="produtos.html" class="btn btn-outline">Catálogo Completo</a>
+        </div>
+
+        <div class="products-grid" id="featured-products-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">Exclusividade</span>
+          <h2 class="section-title">O Ateliê Sob Encomenda</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">01.</span>
+            <h3>Inspiração & Modelo</h3>
+            <p>Escolha uma peça do nosso acervo ou envie sua ideia para criarmos um projeto único.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">02.</span>
+            <h3>Fios & Paleta</h3>
+            <p>Defina a textura do fio, medidas exatas e as cores que harmonizam com seu estilo.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">03.</span>
+            <h3>Confecção Artesanal</h3>
+            <p>Cada ponto é tecido manualmente com acompanhamento próximo até o envio seguro.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center;">
+          <a href="encomende.html" class="btn btn-gold">Solicitar Peça Sob Medida</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-bg-sand">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">Experiências</span>
+          <h2 class="section-title">O que dizem nossas clientes</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <blockquote>“O acabamento da minha bolsa é impecável. Dá para sentir o cuidado e o carinho em cada detalhe da trama.”</blockquote>
+            <cite>— Mariana Almeida, Rio de Janeiro</cite>
+          </div>
+          <div class="testimonial-card">
+            <blockquote>“Encomendei minha bolsa na cor desejada e superou todas as expectativas. Chegou perfumada e muito bem embalada.”</blockquote>
+            <cite>— Camila Vasconcelos, São Paulo</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="Vellé by JÓCROCHÉ" class="footer-logo">
+          <p style="font-size: 0.86rem;">Alta artesania em crochê feita à mão no Brasil. Peças autorais e encomendas exclusivas.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="encomende.html">Sob Encomenda</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="sobre.html#cuidados">Cuidados com o Crochê</a></li>
+            <li><a href="encomende.html">Prazos de Produção</a></li>
+            <li><a href="encomende.html">Orçamento Personalizado</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://instagram.com/by_jocroche" target="_blank" rel="noopener">Instagram: @by_jocroche</a></li>
+            <li>Atendimento via WhatsApp</li>
+            <li>Seg a Sex • 09h às 18h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vellé by JÓCROCHÉ. Todos os direitos reservados.</span>
+        <span>Feito à mão com afeto.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay-backdrop" id="overlay-backdrop" onclick="closeAllModals()"></div>
+  <div class="product-modal" id="product-modal"><div id="modal-content"></div></div>
+
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3>Sua Sacola</h3>
+      <button class="icon-btn" onclick="closeAllModals()" style="font-size: 1.5rem;">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">R$ XX,XX</span>
+      </div>
+      <button class="btn btn-gold" style="width: 100%;" onclick="checkoutWhatsApp()">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
