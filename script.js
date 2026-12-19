@@ -124,7 +124,7 @@ function updateCartUI() {
     .map(
       (item) => `
       <div class="cart-item">
-        <img src="${item.image}" alt="${item.name}">
+        <img src="${item.image}" alt="${item.name}" loading="lazy">
         <div class="cart-item-info">
           <h4>${item.name}</h4>
           <p style="font-size: 0.85rem; color: var(--text-muted);">${formatPrice(item)}</p>
@@ -178,7 +178,7 @@ function openProductModal(productId) {
 
   content.innerHTML = `
     <div class="modal-grid">
-      <img src="${p.image}" alt="${p.name}">
+      <img src="${p.image}" alt="${p.name}" loading="lazy">
       <div class="modal-details">
         <button class="modal-close" onclick="closeAllModals()" aria-label="Fechar">&times;</button>
         <span class="eyebrow">${p.categoryLabel}</span>
