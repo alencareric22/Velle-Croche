@@ -12,7 +12,7 @@ const PRODUCTS = [
     material: "Fio de Malha Branco com Fio Lurex Dourado",
     dimensions: "26cm largura x 22cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-branca-dourada.png",
+    image: "img/bolsa-branca-dourada.svg",
     description: "Bolsa de mão modelo hobo estruturada com alça trançada, argola metálica prateada e entremeio em fio dourado."
   },
   {
@@ -26,7 +26,7 @@ const PRODUCTS = [
     material: "Fio Náutico Marrom Café",
     dimensions: "32cm largura x 28cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-marrom-pingentes.png",
+    image: "img/bolsa-marrom-pingentes.svg",
     description: "Bolsa de ombro em ponto texturizado marrom café com fecho magnético e corrente decorativa com pingentes."
   },
   {
@@ -40,7 +40,7 @@ const PRODUCTS = [
     material: "Fio de Malha Premium Amarelo Manteiga",
     dimensions: "24cm largura x 20cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-amarela-corrente.png",
+    image: "img/bolsa-amarela-corrente.svg",
     description: "Bolsa estruturada em tom amarelo pastel com alça de mão robusta e alça transversal em corrente dourada."
   },
   {
@@ -54,7 +54,7 @@ const PRODUCTS = [
     material: "Fio de Malha Premium Rosa",
     dimensions: "27cm largura x 22cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-rosa-perolas.png",
+    image: "img/bolsa-rosa-perolas.svg",
     description: "Bolsa de mão em ponto baixo centrado rosa com alças duplas, detalhe em pérolas e chaveiro pompom branco."
   }
 ];
@@ -124,7 +124,7 @@ function updateCartUI() {
     .map(
       (item) => `
       <div class="cart-item">
-        <img src="${item.image}" alt="${item.name}">
+        <img src="${item.image}" alt="${item.name}" loading="lazy">
         <div class="cart-item-info">
           <h4>${item.name}</h4>
           <p style="font-size: 0.85rem; color: var(--text-muted);">${formatPrice(item)}</p>
@@ -178,7 +178,7 @@ function openProductModal(productId) {
 
   content.innerHTML = `
     <div class="modal-grid">
-      <img src="${p.image}" alt="${p.name}">
+      <img src="${p.image}" alt="${p.name}" loading="lazy">
       <div class="modal-details">
         <button class="modal-close" onclick="closeAllModals()" aria-label="Fechar">&times;</button>
         <span class="eyebrow">${p.categoryLabel}</span>
