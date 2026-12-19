@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encomende Sob Medida | Vellé by JÓCROCHÉ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Vellé by JÓCROCHÉ">
+        <img src="img/logo.png" alt="Vellé by JÓCROCHÉ">
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="encomende.html" class="active">Encomende</a>
+        <a href="sobre.html">Sobre Nós</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" onclick="openCart()" aria-label="Abrir sacola">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Ateliê Personalizado</span>
+        <h1 class="section-title">Encomende Sua Peça</h1>
+        <p>Criamos peças exclusivas sob medida, respeitando suas cores, medidas e inspirações.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container custom-order-layout">
+        <div>
+          <span class="eyebrow">Como Funciona</span>
+          <h2 class="section-title" style="margin-bottom: 1.2rem;">Do fio ao seu projeto único.</h2>
+          <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.94rem;">
+            Preencha os detalhes ao lado para iniciar seu atendimento personalizado diretamente pelo WhatsApp com a Jô.
+          </p>
+
+          <div style="border-left: 2px solid var(--accent-gold); padding-left: 1.2rem; margin-bottom: 1.5rem;">
+            <h4 style="font-family: var(--font-serif); font-size: 1.25rem;">Prazos Médios de Confecção</h4>
+            <p style="font-size: 0.86rem; color: var(--text-muted); margin-top: 0.3rem;">
+              • Bolsas e Acessórios: 5 a 10 dias úteis<br>
+              • Amigurumis e Mesa Posta: 7 a 12 dias úteis<br>
+              • Vestuário e Mantas: 12 a 20 dias úteis
+            </p>
+          </div>
+
+          <p style="font-size: 0.84rem; color: var(--text-muted);">
+            * A produção é iniciada após a aprovação do orçamento e confirmação do sinal de 50%.
+          </p>
+        </div>
+
+        <div class="order-form-card">
+          <form id="custom-order-form">
+            <div class="form-group">
+              <label for="client-name">Seu Nome</label>
+              <input type="text" id="client-name" required placeholder="Ex: Ana Clara">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="order-category">Categoria da Peça</label>
+                <select id="order-category">
+                  <option value="Bolsas & Acessórios">Bolsas & Acessórios</option>
+                  <option value="Moda & Vestuário">Moda & Vestuário</option>
+                  <option value="Casa & Décor">Casa & Décor</option>
+                  <option value="Amigurumis">Amigurumis</option>
+                  <option value="Projeto Especial">Outro / Projeto Especial</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="order-size">Tamanho ou Medidas</label>
+                <input type="text" id="order-size" placeholder="Ex: Tamanho M ou 35x30cm">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Paleta de Cores Principal</label>
+              <div class="color-swatches">
+                <button type="button" class="swatch-btn selected" data-color="Branco com Dourado">
+                  <span class="swatch-dot" style="background: #F4EFE6;"></span> Branco/Dourado
+                </button>
+                <button type="button" class="swatch-btn" data-color="Amarelo Manteiga">
+                  <span class="swatch-dot" style="background: #F5E69C;"></span> Amarelo
+                </button>
+                <button type="button" class="swatch-btn" data-color="Rosa Chiclete">
+                  <span class="swatch-dot" style="background: #F28EB2;"></span> Rosa
+                </button>
+                <button type="button" class="swatch-btn" data-color="Marrom Café">
+                  <span class="swatch-dot" style="background: #4A352D;"></span> Marrom
+                </button>
+                <button type="button" class="swatch-btn" data-color="Outra Cor">
+                  <span class="swatch-dot" style="background: #B69362;"></span> Outra Cor
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="order-notes">Descreva sua ideia ou referência</label>
+              <textarea id="order-notes" rows="4" required placeholder="Conte qual modelo você imaginou, detalhes de alça, pingentes ou ocasião..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width: 100%;">
+              Enviar Solicitação no WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="Vellé by JÓCROCHÉ" class="footer-logo">
+          <p style="font-size: 0.86rem;">Alta artesania em crochê feita à mão no Brasil.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="encomende.html">Sob Encomenda</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="sobre.html#cuidados">Cuidados com o Crochê</a></li>
+            <li><a href="encomende.html">Prazos de Produção</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li>Instagram: @vellebyjocroche</li>
+            <li>Atendimento via WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vellé by JÓCROCHÉ. Todos os direitos reservados.</span>
+        <span>Feito à mão com afeto.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay-backdrop" id="overlay-backdrop" onclick="closeAllModals()"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3>Sua Sacola</h3>
+      <button class="icon-btn" onclick="closeAllModals()" style="font-size: 1.5rem;">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">R$ XX,XX</span>
+      </div>
+      <button class="btn btn-gold" style="width: 100%;" onclick="checkoutWhatsApp()">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
