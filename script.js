@@ -12,7 +12,7 @@ const PRODUCTS = [
     material: "Fio de Malha Branco com Fio Lurex Dourado",
     dimensions: "26cm largura x 22cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-branca-dourada.svg",
+    image: "img/bolsa-branca-dourada-v3.svg",
     description: "Bolsa de mão modelo hobo estruturada com alça trançada, argola metálica prateada e entremeio em fio dourado."
   },
   {
@@ -26,7 +26,7 @@ const PRODUCTS = [
     material: "Fio Náutico Marrom Café",
     dimensions: "32cm largura x 28cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-marrom-pingentes.svg",
+    image: "img/bolsa-marrom-pingentes-v3.svg",
     description: "Bolsa de ombro em ponto texturizado marrom café com fecho magnético e corrente decorativa com pingentes."
   },
   {
@@ -40,7 +40,7 @@ const PRODUCTS = [
     material: "Fio de Malha Premium Amarelo Manteiga",
     dimensions: "24cm largura x 20cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-amarela-corrente.svg",
+    image: "img/bolsa-amarela-corrente-v3.svg",
     description: "Bolsa estruturada em tom amarelo pastel com alça de mão robusta e alça transversal em corrente dourada."
   },
   {
@@ -54,7 +54,7 @@ const PRODUCTS = [
     material: "Fio de Malha Premium Rosa",
     dimensions: "27cm largura x 22cm altura",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-rosa-perolas.svg",
+    image: "img/bolsa-rosa-perolas-v3.svg",
     description: "Bolsa de mão em ponto baixo centrado rosa com alças duplas, detalhe em pérolas e chaveiro pompom branco."
   },
   {
@@ -68,7 +68,7 @@ const PRODUCTS = [
     material: "Fio de Malha Marrom",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-marrom-perolas-v2.svg",
+    image: "img/bolsa-marrom-perolas-v3.svg",
     description: "Bolsa de mão marrom com alça trançada, argolas prateadas e pérolas aplicadas."
   },
   {
@@ -82,7 +82,7 @@ const PRODUCTS = [
     material: "Fio Náutico Preto",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-preta-corrente-v2.svg",
+    image: "img/bolsa-preta-corrente-v3.svg",
     description: "Bolsa de ombro preta com alça de crochê e corrente prateada decorativa."
   },
   {
@@ -96,7 +96,7 @@ const PRODUCTS = [
     material: "Fio de Malha Bege",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-bege-alca-madeira-v2.svg",
+    image: "img/bolsa-bege-alca-madeira-v3.svg",
     description: "Bolsa de mão bege com alça rígida e tassel, feita à mão."
   },
   {
@@ -110,7 +110,7 @@ const PRODUCTS = [
     material: "Fio de Malha",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-corrente-preta-branca-v2.svg",
+    image: "img/bolsa-corrente-preta-branca-v3.svg",
     description: "Bolsa de ombro com alça trançada e correntinha, nas cores preta e branca."
   },
   {
@@ -124,7 +124,7 @@ const PRODUCTS = [
     material: "Linha de Algodão",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/top-brasil-v2.svg",
+    image: "img/top-brasil-v3.svg",
     description: "Top frente única nas cores do Brasil, com amarração no pescoço."
   },
   {
@@ -138,7 +138,7 @@ const PRODUCTS = [
     material: "Linha de Algodão",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/saia-listrada-brasil-v2.svg",
+    image: "img/saia-listrada-brasil-v3.svg",
     description: "Saia de crochê listrada nas cores do Brasil, com franjas na barra."
   },
   {
@@ -152,7 +152,7 @@ const PRODUCTS = [
     material: "Linha de Algodão Azul",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/conjunto-azul-espelhos-v2.svg",
+    image: "img/conjunto-azul-espelhos-v3.svg",
     description: "Conjunto azul de crochê com aplicações de espelhos."
   },
   {
@@ -166,7 +166,7 @@ const PRODUCTS = [
     material: "Linha de Algodão Laranja",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/conjunto-laranja.svg",
+    image: "img/conjunto-laranja-v3.svg",
     description: "Conjunto laranja de crochê com top e saia de babado branco e mini bolsa."
   }
 ];
