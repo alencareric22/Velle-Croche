@@ -154,6 +154,20 @@ const PRODUCTS = [
     leadTime: "Pronta entrega",
     image: "img/conjunto-azul-espelhos.svg",
     description: "Conjunto azul de crochê com aplicações de espelhos."
+  },
+  {
+    id: 12,
+    name: "Conjunto Laranja",
+    category: "moda",
+    categoryLabel: "Moda",
+    price: 350,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Linha de Algodão Laranja",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/conjunto-laranja.svg",
+    description: "Conjunto laranja de crochê com top e saia de babado branco e mini bolsa."
   }
 ];
 
