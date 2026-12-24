@@ -319,6 +319,13 @@ textarea {
   margin-bottom: 3rem;
 }
 
+.section-subtitle {
+  max-width: 640px;
+  margin: 1rem auto 0;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
 .collections-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
