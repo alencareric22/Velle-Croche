@@ -7,7 +7,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 260,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Branco com Fio Lurex Dourado",
     dimensions: "26cm largura x 22cm altura",
@@ -21,7 +20,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 275,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio Náutico Marrom Café",
     dimensions: "32cm largura x 28cm altura",
@@ -35,7 +33,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 260,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Premium Amarelo Manteiga",
     dimensions: "24cm largura x 20cm altura",
@@ -49,7 +46,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 259,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Premium Rosa",
     dimensions: "27cm largura x 22cm altura",
@@ -63,7 +59,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 259,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Marrom",
     dimensions: "Sob consulta",
@@ -77,7 +72,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 260,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio Náutico Preto",
     dimensions: "Sob consulta",
@@ -91,7 +85,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 259.99,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Bege",
     dimensions: "Sob consulta",
@@ -105,7 +98,6 @@ const PRODUCTS = [
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
     price: 150,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha",
     dimensions: "Sob consulta",
@@ -119,7 +111,6 @@ const PRODUCTS = [
     category: "moda",
     categoryLabel: "Moda",
     price: 189,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Linha de Algodão",
     dimensions: "Sob consulta",
@@ -133,7 +124,6 @@ const PRODUCTS = [
     category: "moda",
     categoryLabel: "Moda",
     price: 385,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Linha de Algodão",
     dimensions: "Sob consulta",
@@ -147,7 +137,6 @@ const PRODUCTS = [
     category: "moda",
     categoryLabel: "Moda",
     price: 349.99,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Linha de Algodão Azul",
     dimensions: "Sob consulta",
@@ -161,7 +150,6 @@ const PRODUCTS = [
     category: "moda",
     categoryLabel: "Moda",
     price: 350,
-    priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Linha de Algodão Laranja",
     dimensions: "Sob consulta",
@@ -171,17 +159,22 @@ const PRODUCTS = [
   }
 ];
 
-let cart = JSON.parse(localStorage.getItem("velle_cart")) || [];
+let cart = (JSON.parse(localStorage.getItem("velle_cart")) || [])
+  .map((item) => {
+    const product = PRODUCTS.find((p) => p.id === item.id);
+    return product ? { ...product, qty: item.qty || 1 } : null;
+  })
+  .filter(Boolean);
 
 function formatPrice(product) {
   if (product.price && product.price > 0) {
     return product.price.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
   }
-  return product.priceDisplay || "R$ XX,XX";
+  return "R$ 0,00";
 }
 
 function formatBRL(value) {
-  if (!value || value <= 0) return "R$ XX,XX";
+  if (!value || value <= 0) return "R$ 0,00";
   return value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 }
 
@@ -270,7 +263,7 @@ function checkoutInstagram() {
   }
   let message = "Olá, Jô! Gostaria de finalizar meu pedido na *Vellé by JÓCROCHÉ*:\n\n";
   cart.forEach((item) => {
-    const unitLabel = item.price > 0 ? formatBRL(item.price * item.qty) : item.priceDisplay;
+    const unitLabel = formatBRL((item.price || 0) * item.qty);
     message += `• ${item.qty}x ${item.name} (${unitLabel})\n`;
   });
   const total = cart.reduce((acc, item) => acc + (item.price || 0) * item.qty, 0);
