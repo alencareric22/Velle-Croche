@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "5521999999999";
+const INSTAGRAM_DM = "https://ig.me/m/by_jocroche";
 
 const PRODUCTS = [
   {
@@ -6,7 +6,7 @@ const PRODUCTS = [
     name: "Bolsa Hobo Branca com Fio Dourado",
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
-    price: 0,
+    price: 260,
     priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Branco com Fio Lurex Dourado",
@@ -20,7 +20,7 @@ const PRODUCTS = [
     name: "Bolsa Tote Marrom Café com Pingentes",
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
-    price: 0,
+    price: 275,
     priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio Náutico Marrom Café",
@@ -34,7 +34,7 @@ const PRODUCTS = [
     name: "Bolsa Mini Amarelo Manteiga com Corrente",
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
-    price: 0,
+    price: 260,
     priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Premium Amarelo Manteiga",
@@ -48,7 +48,7 @@ const PRODUCTS = [
     name: "Bolsa Rosa Chiclete com Pérolas e Pompom",
     category: "bolsas",
     categoryLabel: "Bolsas & Acessórios",
-    price: 0,
+    price: 259,
     priceDisplay: "R$ XX,XX",
     status: "pronta-entrega",
     material: "Fio de Malha Premium Rosa",
@@ -56,6 +56,104 @@ const PRODUCTS = [
     leadTime: "Pronta entrega",
     image: "img/bolsa-rosa-perolas.svg",
     description: "Bolsa de mão em ponto baixo centrado rosa com alças duplas, detalhe em pérolas e chaveiro pompom branco."
+  },
+  {
+    id: 5,
+    name: "Bolsa Marrom com Pérolas",
+    category: "bolsas",
+    categoryLabel: "Bolsas & Acessórios",
+    price: 259,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Fio de Malha Marrom",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/bolsa-marrom-perolas.svg",
+    description: "Bolsa de mão marrom com alça trançada, argolas prateadas e pérolas aplicadas."
+  },
+  {
+    id: 6,
+    name: "Bolsa Preta com Corrente Prateada",
+    category: "bolsas",
+    categoryLabel: "Bolsas & Acessórios",
+    price: 275,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Fio Náutico Preto",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/bolsa-preta-corrente.svg",
+    description: "Bolsa de ombro preta com alça de crochê e corrente prateada decorativa."
+  },
+  {
+    id: 7,
+    name: "Bolsa Bege com Alça de Madeira",
+    category: "bolsas",
+    categoryLabel: "Bolsas & Acessórios",
+    price: 297,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Fio de Malha Bege",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/bolsa-bege-alca-madeira.svg",
+    description: "Bolsa de mão bege com alça rígida e tassel, feita à mão."
+  },
+  {
+    id: 8,
+    name: "Bolsa com Corrente Preta ou Branca",
+    category: "bolsas",
+    categoryLabel: "Bolsas & Acessórios",
+    price: 260,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Fio de Malha",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/bolsa-corrente-preta-branca.svg",
+    description: "Bolsa de ombro com alça trançada e correntinha, nas cores preta e branca."
+  },
+  {
+    id: 9,
+    name: "Top Brasil",
+    category: "moda",
+    categoryLabel: "Moda",
+    price: 189,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Linha de Algodão",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/top-brasil.svg",
+    description: "Top frente única nas cores do Brasil, com amarração no pescoço."
+  },
+  {
+    id: 10,
+    name: "Saia Listrada Brasil",
+    category: "moda",
+    categoryLabel: "Moda",
+    price: 385,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Linha de Algodão",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/saia-listrada-brasil.svg",
+    description: "Saia de crochê listrada nas cores do Brasil, com franjas na barra."
+  },
+  {
+    id: 11,
+    name: "Conjunto Azul com Espelhos",
+    category: "moda",
+    categoryLabel: "Moda",
+    price: 349.99,
+    priceDisplay: "R$ XX,XX",
+    status: "pronta-entrega",
+    material: "Linha de Algodão Azul",
+    dimensions: "Sob consulta",
+    leadTime: "Pronta entrega",
+    image: "img/conjunto-azul-espelhos.svg",
+    description: "Conjunto azul de crochê com aplicações de espelhos."
   }
 ];
 
@@ -151,7 +249,7 @@ function closeAllModals() {
   document.getElementById("overlay-backdrop")?.classList.remove("active");
 }
 
-function checkoutWhatsApp() {
+function checkoutInstagram() {
   if (cart.length === 0) {
     alert("Adicione pelo menos uma peça à sacola antes de finalizar.");
     return;
@@ -165,9 +263,17 @@ function checkoutWhatsApp() {
   if (total > 0) {
     message += `\n*Total estimado:* ${formatBRL(total)}`;
   }
-  message += `\nAguardo informações sobre valores, frete e pagamento.`;
+  message += `\nAguardo informações sobre frete e pagamento.`;
 
-  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank");
+  enviarPedidoInstagram(message);
+}
+
+function enviarPedidoInstagram(message) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(message).catch(() => {});
+  }
+  alert("Seu pedido foi copiado! Vamos abrir a DM do Instagram da Jô (@by_jocroche): é só colar a mensagem e enviar.");
+  window.open(INSTAGRAM_DM, "_blank");
 }
 
 function openProductModal(productId) {
@@ -312,7 +418,7 @@ function initCustomOrderPage() {
       `• *Medidas/Tamanho:* ${size || "A definir"}\n` +
       `• *Detalhes/Referência:* ${notes}`;
 
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+    enviarPedidoInstagram(msg);
   });
 }
 
