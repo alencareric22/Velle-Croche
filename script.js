@@ -68,7 +68,7 @@ const PRODUCTS = [
     material: "Fio de Malha Marrom",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-marrom-perolas.svg",
+    image: "img/bolsa-marrom-perolas-v2.svg",
     description: "Bolsa de mão marrom com alça trançada, argolas prateadas e pérolas aplicadas."
   },
   {
@@ -82,7 +82,7 @@ const PRODUCTS = [
     material: "Fio Náutico Preto",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-preta-corrente.svg",
+    image: "img/bolsa-preta-corrente-v2.svg",
     description: "Bolsa de ombro preta com alça de crochê e corrente prateada decorativa."
   },
   {
@@ -96,7 +96,7 @@ const PRODUCTS = [
     material: "Fio de Malha Bege",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-bege-alca-madeira.svg",
+    image: "img/bolsa-bege-alca-madeira-v2.svg",
     description: "Bolsa de mão bege com alça rígida e tassel, feita à mão."
   },
   {
@@ -110,7 +110,7 @@ const PRODUCTS = [
     material: "Fio de Malha",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/bolsa-corrente-preta-branca.svg",
+    image: "img/bolsa-corrente-preta-branca-v2.svg",
     description: "Bolsa de ombro com alça trançada e correntinha, nas cores preta e branca."
   },
   {
@@ -124,7 +124,7 @@ const PRODUCTS = [
     material: "Linha de Algodão",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/top-brasil.svg",
+    image: "img/top-brasil-v2.svg",
     description: "Top frente única nas cores do Brasil, com amarração no pescoço."
   },
   {
@@ -138,7 +138,7 @@ const PRODUCTS = [
     material: "Linha de Algodão",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/saia-listrada-brasil.svg",
+    image: "img/saia-listrada-brasil-v2.svg",
     description: "Saia de crochê listrada nas cores do Brasil, com franjas na barra."
   },
   {
@@ -152,7 +152,7 @@ const PRODUCTS = [
     material: "Linha de Algodão Azul",
     dimensions: "Sob consulta",
     leadTime: "Pronta entrega",
-    image: "img/conjunto-azul-espelhos.svg",
+    image: "img/conjunto-azul-espelhos-v2.svg",
     description: "Conjunto azul de crochê com aplicações de espelhos."
   },
   {
